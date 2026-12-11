@@ -1,9 +1,9 @@
 # Responsi Senior Project - Studi Kasus 1
 
-Nama : [NAMA]  
-NIU : [NIU]  
-Sesi : [SESI]  
-Secret String : [SECRET_STRING]
+Nama : Akhnaf Fawzan Yogatrisna
+NIU : 536720
+Sesi : Responsi 2 
+Secret String : 0d517b2844cafce077b899f4a12ff2843147cdfda0595b0a159ab9f65c5c64c020261211025845
 
 ## Checklist Responsi
 
